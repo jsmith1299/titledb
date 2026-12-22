@@ -9,7 +9,7 @@ from pathlib import Path
 
 VERSIONS_TXT_URL = (
     "https://raw.githubusercontent.com/"
-    "16BitWonder/nx-versions/master/versions.txt"
+    "jsmith1299/titledb/refs/heads/main/versions.txt"
 )
 
 VERSIONS_JSON_URL = (
